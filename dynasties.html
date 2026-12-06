@@ -1,11 +1,79 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>حکومت‌ها و سلسله‌ها | Persia World</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
-<body><div class="top-pattern"></div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">𓃭</span><span><strong>Persia World</strong><small>جهان تاریخ و تمدن ایران</small></span></a><button class="menu-toggle" id="menuToggle">☰</button><nav class="main-nav" id="mainNav"><a href="index.html">خانه</a><a href="timeline.html">خط زمانی</a><a class="active" href="dynasties.html">حکومت‌ها و سلسله‌ها</a><a href="sources.html">منابع</a></nav></header>
-<main class="page-main"><div class="page-title"><span class="eyebrow">دانشنامه‌ی ایران</span><h1>حکومت‌ها و سلسله‌ها</h1><p>از تمدن‌ها و شاهنشاهی‌های باستان تا حکومت‌های دوره‌ی معاصر</p></div>
-<div class="section-toolbar"><input id="itemSearch" type="search" placeholder="جست‌وجو در این بخش..."><span id="itemCount" class="result-count"></span></div>
-<div class="entry-grid" id="entryGrid" data-section="dynasties"></div>
-<div class="notice">این بخش در حال تکمیل پژوهشی است. مدخل‌ها پس از بررسی مقاله‌ی مرتبط در ویکی‌پدیای فارسی، همراه با تاریخ بررسی و پیوند منبع اضافه می‌شوند.</div></main>
-<footer class="site-footer"><div class="footer-brand">Persia World</div><a href="sources.html">منابع و شیوه‌ی پژوهش</a></footer><script src="js/data.js"></script><script src="js/main.js"></script></body></html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101e19">
+  <title>حکومت‌ها و سلسله‌ها | Persia World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dynasties.css">
+</head>
+<body class="dynasties-page">
+  <div class="top-pattern"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">𓃭</span><span><strong>Persia World</strong><small>جهان تاریخ و تمدن ایران</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز و بسته کردن فهرست">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">خانه</a>
+      <a href="timeline.html">خط زمانی</a>
+      <a class="active" href="dynasties.html">حکومت‌ها و سلسله‌ها</a>
+      <a href="leaders.html">پادشاهان و رهبران</a>
+      <a href="sources.html">منابع</a>
+    </nav>
+  </header>
+
+  <main class="dynasty-main">
+    <section class="dynasty-intro">
+      <div class="dynasty-intro-ornament" aria-hidden="true">𐎠</div>
+      <span class="dynasty-kicker">گذر از هزاران سال فرمانروایی</span>
+      <h1>فرمانروایانِ سرزمین ایران</h1>
+      <p>از دولت‌ها و تمدن‌های باستانی تا حکومت معاصر؛ یک مسیر تاریخی تعاملی برای شناخت قدرت، سیاست و دگرگونی‌های ایران.</p>
+      <div class="dynasty-intro-rule"><span>✦</span><i></i><span>✦</span></div>
+      <div class="dynasty-stats" aria-label="آمار خط زمانی">
+        <div><strong id="dynastyTotal">—</strong><span>مدخل تاریخی</span></div>
+        <div><strong>۵۰۰۰+</strong><span>سال تاریخ</span></div>
+        <div><strong>۳</strong><span>دورهٔ کلی</span></div>
+      </div>
+    </section>
+
+    <section class="timeline-shell" aria-labelledby="timelineHeading">
+      <div class="section-heading dynasty-section-heading">
+        <span class="eyebrow">خط زمان شاهنشاهی</span>
+        <h2 id="timelineHeading">مسیر حکومت‌ها در تاریخ ایران</h2>
+        <p>برای دیدن شرح هر حکومت، نشان آن را انتخاب کن. مسیر از قدیمی‌ترین دوره در سمت چپ آغاز می‌شود.</p>
+      </div>
+      <div class="timeline-legend" aria-label="دوره‌های تاریخی">
+        <span><i class="legend-dot ancient"></i> دوران باستان</span>
+        <span><i class="legend-dot medieval"></i> دوران میانه</span>
+        <span><i class="legend-dot modern"></i> دوران جدید و معاصر</span>
+        <span><i class="legend-dot regional"></i> حکومت منطقه‌ای / هم‌زمان</span>
+      </div>
+      <div class="timeline-viewport" id="timelineViewport" tabindex="0" aria-label="خط زمان افقی؛ برای پیمایش از کلیدهای جهت‌دار یا نوار پیمایش استفاده کن">
+        <div class="timeline-track" id="dynastyTrack"></div>
+      </div>
+      <div class="timeline-hint"><span>←</span> برای دیدن ادامهٔ تاریخ، خط را افقی پیمایش کن <span>→</span></div>
+    </section>
+
+    <section class="dynasty-detail-wrap" id="dynastyDetail" aria-live="polite" aria-label="شرح حکومت انتخاب‌شده">
+      <div class="detail-loading">در حال آماده‌سازی دفتر تاریخ…</div>
+    </section>
+
+    <aside class="research-note">
+      <span class="research-note-symbol">✧</span>
+      <div><strong>یادداشت پژوهشی</strong><p>این خط زمان، حکومت‌های فراگیر و شماری از حکومت‌های منطقه‌ای را کنار هم نشان می‌دهد؛ بنابراین بعضی دوره‌ها با یکدیگر هم‌پوشانی دارند و به معنی فرمانروایی هم‌زمان بر سراسر ایران نیستند. برای دوره‌های باستانی و میانه از سال‌شماری میلادی و پیش از میلاد استفاده شده و برای حکومت‌های معاصر، تاریخ هجری خورشیدی همراه با معادل میلادی آمده است. تاریخ‌های تقریبی و دامنهٔ قلمرو باید در هر مدخل با منبع اختصاصی سنجیده شوند.</p></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">Persia World</div>
+    <p class="wiki-attribution">مبنای روایت‌های تاریخی این بخش: مقالهٔ «ایران»، بخش «تاریخ»، در ویکی‌پدیای فارسی؛ برای هر حکومت، نام مقالهٔ تکمیلی آن نیز در پایین پرونده درج شده است. متن‌های اقتباسی به‌صورت مستقل بازنویسی شده‌اند. انتساب: مشارکت‌کنندگان ویکی‌پدیای فارسی؛ مجوز محتوای اقتباسی: CC BY-SA 4.0؛ تاریخ بازبینی منابع: ۶ دسامبر ۲۰۲۶.</p>
+    <a href="sources.html">منابع و شیوهٔ پژوهش</a>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/dynasty-stories.js"></script>
+  <script src="js/dynasties.js"></script>
+</body>
+</html>
