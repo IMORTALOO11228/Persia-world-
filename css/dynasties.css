@@ -145,3 +145,49 @@
 @media (prefers-reduced-motion: reduce) {
   .narrative-chapter { scroll-behavior: auto; }
 }
+
+
+/* تصاویر مستند پرچم و قلمرو — Wikimedia Commons */
+.detail-media-grid { align-items:stretch; }
+.detail-media-card {
+  min-width:0; margin:0; display:flex; flex-direction:column; overflow:hidden;
+  border:1px solid #d5c29a; background:linear-gradient(145deg,#fffaf0,#f1e5cb);
+  box-shadow:0 7px 22px #3f2d160d; transition:transform .25s, box-shadow .25s;
+}
+.detail-media-card:hover { transform:translateY(-3px); box-shadow:0 12px 27px #3f2d1618; }
+.detail-media-frame {
+  position:relative; display:grid; place-items:center; min-height:230px; height:270px;
+  padding:14px; overflow:hidden; background:
+    radial-gradient(circle at 50% 45%,#fffdf7,#eee1c4 78%);
+  border-bottom:1px solid #ddcba5;
+}
+.detail-media-frame img { display:block; width:100%; height:100%; max-height:245px; object-fit:contain; }
+.is-flag-card .detail-media-frame { height:190px; min-height:190px; }
+.is-flag-card .detail-media-frame img { max-height:164px; }
+.media-image-fallback { display:none; padding:24px; text-align:center; color:#766344; font-size:13px; line-height:2; }
+.media-image-error .media-image-fallback { display:block; }
+.detail-media-card figcaption { display:flex; flex-direction:column; align-items:flex-start; gap:7px; padding:15px 17px 17px; }
+.detail-media-card figcaption strong { color:#76552a; font-size:17px; }
+.detail-media-card .media-caption { color:#554832; font-size:14px; line-height:1.9; }
+.detail-media-card figcaption small { color:#806f53; font-size:11px; line-height:1.8; }
+.detail-media-card figcaption a { color:#236b67; font-size:12px; line-height:1.8; text-decoration:underline; text-underline-offset:3px; }
+.detail-media-card figcaption a:hover { color:#174b48; }
+.media-placeholder-note { min-height:230px; }
+.media-research-note { margin:14px 0 0; padding:12px 15px; border-right:3px solid #9e7a42; background:#efe4cb; color:#6d5c40; font-size:12px; line-height:2; }
+@media(max-width:760px) {
+  .detail-media-grid { grid-template-columns:1fr; }
+  .detail-media-frame { height:235px; min-height:210px; }
+  .detail-media-frame img { max-height:210px; }
+  .is-flag-card .detail-media-frame { height:170px; min-height:170px; }
+}
+@media(prefers-reduced-motion:reduce) { .detail-media-card { transition:none; } .detail-media-card:hover { transform:none; } }
+
+
+/* برچسب نوع سند تصویری: پرچم تاریخی، بازسازی هنری یا تصویرسازی نمادین */
+.media-status-label {
+  display:inline-flex; align-items:center; width:fit-content; max-width:100%;
+  padding:4px 10px; border:1px solid #c9ad72; border-radius:999px;
+  background:#f5ecd7; color:#76552a; font-size:11px; font-weight:700; line-height:1.7;
+}
+.media-source-note { color:#806f53; font-size:12px; line-height:1.8; }
+.is-flag-card .detail-media-frame img { max-width:100%; object-fit:contain; }
