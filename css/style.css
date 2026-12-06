@@ -1375,3 +1375,331 @@ body li {
     }
 }
 
+
+/* =====================================================
+   PERSIA WORLD — READABILITY & TYPOGRAPHY FINAL FIX
+   خوانایی بهتر، اندازه بزرگ‌تر، حذف کادر جست‌وجوی هشت بخش
+===================================================== */
+
+/* -----------------------------------------
+   1. اندازه پایه نوشته‌ها
+----------------------------------------- */
+
+body {
+    font-size: 20px !important;
+    line-height: 2.2;
+}
+
+/* متن‌های عمومی */
+
+body p,
+body li {
+    font-size: 19px !important;
+    line-height: 2.25 !important;
+}
+
+/* متن‌های کوچک که بیش از حد ریز هستند */
+
+body small {
+    font-size: 16px !important;
+    line-height: 2 !important;
+}
+
+/* -----------------------------------------
+   2. خوانایی صفحه اصلی روی کاغذ کهن
+----------------------------------------- */
+
+body:has(.hero) {
+    color: #302719 !important;
+}
+
+body:has(.hero) .section-heading p,
+body:has(.hero) .intro-text {
+    color: #302719 !important;
+}
+
+body:has(.hero) .section-heading .eyebrow,
+body:has(.hero) .ornament {
+    color: #60421f !important;
+}
+
+/* عنوان‌های صفحه اصلی */
+
+.hero h1 {
+    font-size: clamp(52px, 7vw, 88px) !important;
+}
+
+.hero-lead {
+    font-size: 21px !important;
+    color: #fff4df !important;
+    line-height: 2.3 !important;
+}
+
+.section-heading h2 {
+    font-size: 43px !important;
+}
+
+/* -----------------------------------------
+   3. نوشته‌های کارت‌های اصلی صفحه خانه
+----------------------------------------- */
+
+.category-card h3 {
+    color: #fff0cc !important;
+    font-size: 24px !important;
+}
+
+.category-card p {
+    color: #fff5e5 !important;
+    font-size: 18px !important;
+    line-height: 2.2 !important;
+}
+
+.card-number {
+    color: #ffe4a5 !important;
+    font-size: 16px !important;
+}
+
+/* -----------------------------------------
+   4. خوانایی کامل صفحات داخلی
+   زمینه آبی پارسی و طلایی
+----------------------------------------- */
+
+body:has(.page-main) {
+    color: #fff1d8 !important;
+}
+
+.page-main {
+    color: #fff1d8 !important;
+}
+
+/* عنوان و توضیحات بالای صفحات */
+
+.page-title h1 {
+    color: #ffe1a0 !important;
+    font-size: 50px !important;
+    text-shadow: 0 3px 16px rgba(0,0,0,.5) !important;
+}
+
+.page-title p {
+    color: #fff4e1 !important;
+    font-size: 21px !important;
+}
+
+.page-title .eyebrow {
+    color: #ffe0a0 !important;
+    font-size: 19px !important;
+}
+
+/* پیام‌های توضیحی خارج از کارت‌ها */
+
+.page-main .notice {
+    background: rgba(4, 17, 31, .72) !important;
+    color: #fff2dc !important;
+    border-right: 5px solid #e5c27c !important;
+    font-size: 19px !important;
+    line-height: 2.3 !important;
+    padding: 24px !important;
+}
+
+/* متن حالت خالی */
+
+.page-main .empty-state {
+    color: #fff2dc !important;
+    font-size: 20px !important;
+}
+
+/* -----------------------------------------
+   5. متن‌های داخل کارت‌های روشن
+----------------------------------------- */
+
+.entry-card,
+.entry-card * {
+    color: #302719;
+}
+
+.entry-card {
+    background-color: #f1e4c9 !important;
+}
+
+.entry-card h2 {
+    color: #482328 !important;
+    font-size: 33px !important;
+    line-height: 2 !important;
+}
+
+.entry-card p {
+    color: #302719 !important;
+    font-size: 19px !important;
+    line-height: 2.3 !important;
+}
+
+.entry-card strong {
+    color: #183629 !important;
+    font-size: 19px !important;
+}
+
+.entry-card .entry-tag {
+    color: #66451d !important;
+    font-size: 17px !important;
+}
+
+.entry-card .source-link {
+    color: #075456 !important;
+    font-size: 17px !important;
+    text-decoration: underline;
+}
+
+/* -----------------------------------------
+   6. پاورقی سایت
+----------------------------------------- */
+
+.site-footer {
+    color: #fff1d8 !important;
+}
+
+.site-footer p,
+.site-footer small,
+.site-footer a {
+    color: #fff1d8 !important;
+    font-size: 17px !important;
+}
+
+.site-footer .footer-brand {
+    color: #ffe0a0 !important;
+    font-size: 34px !important;
+}
+
+/* -----------------------------------------
+   7. سربرگ و منوی اصلی
+----------------------------------------- */
+
+.site-header {
+    color: #fff1d8 !important;
+}
+
+.main-nav a {
+    color: #fff0d2 !important;
+    font-size: 19px !important;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #ffe09b !important;
+}
+
+.brand small {
+    color: #fff0d2 !important;
+    font-size: 16px !important;
+}
+
+/* -----------------------------------------
+   8. بزرگ‌تر شدن نوشته‌های خط زمانی
+----------------------------------------- */
+
+.timeline-card h3 {
+    color: #482328 !important;
+    font-size: 32px !important;
+}
+
+.timeline-card p {
+    color: #302719 !important;
+    font-size: 19px !important;
+    line-height: 2.3 !important;
+}
+
+.timeline-date {
+    color: #66451d !important;
+    font-size: 17px !important;
+}
+
+/* -----------------------------------------
+   9. حذف کادر جست‌وجو از تمام هشت بخش
+----------------------------------------- */
+
+.page-main > .section-toolbar {
+    display: none !important;
+}
+
+/* -----------------------------------------
+   10. اندازه مناسب دکمه‌ها و لینک‌ها
+----------------------------------------- */
+
+.btn,
+.btn-outline,
+.text-link,
+.small-link {
+    font-size: 18px !important;
+}
+
+/* -----------------------------------------
+   11. تنظیم اندازه‌ها برای لپ‌تاپ
+----------------------------------------- */
+
+@media (min-width: 1024px) {
+
+    .page-main {
+        max-width: 1320px;
+        padding-left: 38px;
+        padding-right: 38px;
+    }
+
+    .page-title h1 {
+        font-size: 55px !important;
+    }
+
+    .page-title p {
+        font-size: 22px !important;
+    }
+
+    .entry-grid {
+        gap: 25px;
+    }
+
+    .entry-card {
+        padding: 30px !important;
+    }
+
+    .entry-card h2 {
+        font-size: 35px !important;
+    }
+
+    .entry-card p {
+        font-size: 20px !important;
+    }
+}
+
+/* -----------------------------------------
+   12. تناسب با صفحه‌های موبایل
+----------------------------------------- */
+
+@media (max-width: 650px) {
+
+    body p,
+    body li {
+        font-size: 17px !important;
+    }
+
+    .page-title h1 {
+        font-size: 38px !important;
+    }
+
+    .page-title p {
+        font-size: 17px !important;
+    }
+
+    .page-main .notice {
+        font-size: 16px !important;
+    }
+
+    .entry-card h2 {
+        font-size: 27px !important;
+    }
+
+    .entry-card p {
+        font-size: 16px !important;
+    }
+
+    .main-nav a {
+        font-size: 17px !important;
+    }
+}
