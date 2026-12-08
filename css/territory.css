@@ -1,0 +1,14 @@
+/* PERSIA WORLD — صفحهٔ متنی سرزمین ایران */
+.territory-main{max-width:1240px;margin:0 auto;padding:38px 5% 80px}
+.territory-hero{padding:64px 7%;text-align:center;color:#f7f0df;background:radial-gradient(circle at 50% 0%,#ffffff14,transparent 45%),linear-gradient(135deg,#101e19,#294638);border:1px solid #b18a45;box-shadow:0 18px 45px #1c160f20;position:relative;overflow:hidden}
+.territory-hero:before{content:"𐎠";position:absolute;inset:auto auto -90px 4%;font-size:260px;color:#d5b66e12;pointer-events:none}
+.territory-kicker{color:#ead7a7;font-size:14px}
+.territory-hero h1{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(42px,6vw,68px);font-weight:400;color:#f0d796;margin:10px 0 20px}
+.territory-hero>p{max-width:760px;margin:0 auto;color:#e5dac4;font-size:17px;line-height:2}
+.territory-reading{margin-top:42px}
+.territory-section-title{margin-bottom:22px}
+.territory-section-title h2{font-family:"Noto Nastaliq Urdu",serif;font-size:32px;font-weight:400;color:#294638;margin:6px 0}
+.iran-history-text{background:#fbf6e9;border:1px solid #d6c39b;padding:clamp(20px,4vw,44px);box-shadow:0 10px 30px #30291e0d}
+.iran-history-text p{margin:0 0 22px;text-align:justify;font-size:16px;line-height:2.35}
+.iran-history-text p:last-child{margin-bottom:0}
+@media(max-width:760px){.territory-main{padding:22px 4% 55px}.territory-hero{padding:42px 6%}.territory-section-title h2{font-size:27px}.iran-history-text p{font-size:15px}}
